@@ -1,6 +1,6 @@
 # GenAI-Lab-Experiments  <!-- rename to the repo name given in Classroom -->
 
-Hands-on experiments in custom GPT design and OpenAI API integration, using a **school-office assistant ("SchoolDesk Assistant")** as the real-world application.
+Hands-on experiments in custom GPT design and OpenAI API/GEMINI integration, using a **school-office assistant ("SchoolDesk Assistant")** as the real-world application.
 
 ## Repository Structure
 ```
