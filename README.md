@@ -1,4 +1,4 @@
-# GenAI-Lab-Experiments  <!-- rename to the repo name given in Classroom -->
+# Agentic-AI 
 
 Hands-on experiments in custom GPT design and OpenAI API/GEMINI integration, using a **school-office assistant ("SchoolDesk Assistant")** as the real-world application.
 
@@ -39,10 +39,3 @@ python Lab2_OpenAI_API/chatbot.py
 - Iterative prompt refinement based on test evidence
 - Chat Completions roles, conversational memory (sliding window)
 - Secure credential handling and exception handling in LLM apps
-
-## Submission Checklist
-- [ ] Repo named as instructed; faculty added as collaborator (email from Classroom)
-- [ ] Screenshots added to both `screenshots/` folders
-- [ ] Observed results filled in
-- [ ] No API keys in any commit; regular commits made
-- [ ] Repo link submitted on Google Classroom
