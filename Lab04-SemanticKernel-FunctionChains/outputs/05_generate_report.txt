@@ -1,0 +1,34 @@
+BATTING PERFORMANCE REPORT
+==============================================================
+Source file      : batting_innings.csv
+Rows loaded      : 225
+Rows after clean : 209
+  dropped (missing_or_non_numeric): 6
+  dropped (duplicate_innings): 3
+  dropped (invalid_values): 5
+  dropped (impossible_boundaries): 2
+
+Player          Inn  Runs    Avg      SR  Role
+--------------------------------------------------------------
+Arjun Mehta      23  1054  52.70  132.08  Anchor
+Vikram Rao       24  1012  56.22  118.78  Anchor
+Rohan Iyer       21   749  44.06  148.02  Elite Aggressor
+Tanmay Joshi     22   471  29.44  112.95  Developing
+Aman Verma       20   431  28.73  127.51  Developing
+Sameer Khan      22   402  19.14  125.23  Developing
+Karan Sethi      18   390  24.38  140.79  Power Hitter
+Dev Nair         21   307  14.62  115.41  Developing
+Ishaan Bose      18   190  15.83  137.68  Developing
+Nikhil Reddy     20    77   4.53  116.67  Developing
+
+HIGHLIGHTS
+  Most runs        : Arjun Mehta (1054)
+  Best average     : Vikram Rao (56.22)
+  Best strike rate : Rohan Iyer (148.02)
+  Most boundary-reliant: Arjun Mehta (38.3% of runs in 4s/6s)
+
+ROLE DISTRIBUTION
+  Developing              6
+  Anchor                  2
+  Elite Aggressor         1
+  Power Hitter            1
