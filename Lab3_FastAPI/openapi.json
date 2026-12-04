@@ -1,0 +1,609 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AirWatch India API",
+    "description": "Explore and analyse daily air-quality readings (PM2.5, PM10, NO2, SO2, CO, O3) for Indian cities. Built for Lab 3: FastAPI with custom actions and OpenAPI specification. The bundled dataset is simulated.",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/": {
+      "get": {
+        "tags": [
+          "General"
+        ],
+        "summary": "Welcome",
+        "description": "Welcome message with links to the documentation.",
+        "operationId": "home__get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/cities": {
+      "get": {
+        "tags": [
+          "General"
+        ],
+        "summary": "Dataset overview",
+        "description": "Cities available, row counts and the covered date range.",
+        "operationId": "list_cities_cities_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          }
+        }
+      }
+    },
+    "/summary/{city}": {
+      "get": {
+        "tags": [
+          "Analysis"
+        ],
+        "summary": "Descriptive statistics",
+        "description": "Count, missing, mean, median, std, min, quartiles, max and skewness.",
+        "operationId": "summary_summary__city__get",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "City"
+            }
+          },
+          {
+            "name": "pollutant",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/Pollutant",
+              "description": "Pollutant to summarise",
+              "default": "pm25"
+            },
+            "description": "Pollutant to summarise"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/trend/{city}": {
+      "get": {
+        "tags": [
+          "Analysis"
+        ],
+        "summary": "Monthly average trend",
+        "description": "Monthly mean of a pollutant, plus the most and least polluted month.",
+        "operationId": "trend_trend__city__get",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "City"
+            }
+          },
+          {
+            "name": "pollutant",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/Pollutant",
+              "description": "Pollutant to trend",
+              "default": "pm25"
+            },
+            "description": "Pollutant to trend"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/ranking": {
+      "get": {
+        "tags": [
+          "Analysis"
+        ],
+        "summary": "Rank cities by pollutant",
+        "description": "Cities ordered from highest to lowest average concentration.",
+        "operationId": "ranking_ranking_get",
+        "parameters": [
+          {
+            "name": "pollutant",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/Pollutant",
+              "description": "Pollutant to rank by",
+              "default": "pm25"
+            },
+            "description": "Pollutant to rank by"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/missing-report": {
+      "get": {
+        "tags": [
+          "Data Quality"
+        ],
+        "summary": "Missing value report",
+        "description": "Custom action 1: missing count and percentage for every pollutant column.",
+        "operationId": "missing_report_missing_report_get",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "description": "Optional city filter",
+              "title": "City"
+            },
+            "description": "Optional city filter"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/outliers/{city}": {
+      "get": {
+        "tags": [
+          "Data Quality"
+        ],
+        "summary": "Detect outliers",
+        "description": "Custom action 2: flag unusually high or low readings using IQR or Z-score.",
+        "operationId": "outliers_outliers__city__get",
+        "parameters": [
+          {
+            "name": "city",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "City"
+            }
+          },
+          {
+            "name": "pollutant",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/Pollutant",
+              "description": "Pollutant to check",
+              "default": "pm25"
+            },
+            "description": "Pollutant to check"
+          },
+          {
+            "name": "method",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "$ref": "#/components/schemas/OutlierMethod",
+              "description": "iqr or zscore",
+              "default": "iqr"
+            },
+            "description": "iqr or zscore"
+          },
+          {
+            "name": "threshold",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "number",
+              "maximum": 6.0,
+              "minimum": 1.0,
+              "description": "Z-score cut-off (zscore only)",
+              "default": 3.0,
+              "title": "Threshold"
+            },
+            "description": "Z-score cut-off (zscore only)"
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "integer",
+              "maximum": 100,
+              "minimum": 1,
+              "description": "Max outlier rows to return",
+              "default": 10,
+              "title": "Limit"
+            },
+            "description": "Max outlier rows to return"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/aqi": {
+      "post": {
+        "tags": [
+          "AQI"
+        ],
+        "summary": "Calculate AQI",
+        "description": "Custom action 3: compute sub-indices, overall AQI (max), category and advice.",
+        "operationId": "calculate_aqi_aqi_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AQIRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AQIResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AQIRequest": {
+        "properties": {
+          "pm25": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 2000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pm25",
+            "description": "PM2.5 in ug/m3"
+          },
+          "pm10": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 3000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pm10",
+            "description": "PM10 in ug/m3"
+          },
+          "no2": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 2000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "No2",
+            "description": "NO2 in ug/m3"
+          },
+          "so2": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 3000.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "So2",
+            "description": "SO2 in ug/m3"
+          },
+          "co": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 100.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Co",
+            "description": "CO in mg/m3"
+          },
+          "o3": {
+            "anyOf": [
+              {
+                "type": "number",
+                "maximum": 1500.0,
+                "minimum": 0.0
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "O3",
+            "description": "O3 in ug/m3"
+          }
+        },
+        "type": "object",
+        "title": "AQIRequest",
+        "description": "24-hour average concentrations. Provide at least 3, including PM2.5 or PM10.",
+        "example": {
+          "co": 1.4,
+          "no2": 62,
+          "pm10": 260,
+          "pm25": 145,
+          "so2": 14
+        }
+      },
+      "AQIResponse": {
+        "properties": {
+          "aqi": {
+            "type": "integer",
+            "title": "Aqi"
+          },
+          "category": {
+            "type": "string",
+            "title": "Category"
+          },
+          "dominant_pollutant": {
+            "type": "string",
+            "title": "Dominant Pollutant"
+          },
+          "sub_indices": {
+            "additionalProperties": {
+              "type": "number"
+            },
+            "type": "object",
+            "title": "Sub Indices"
+          },
+          "health_advice": {
+            "type": "string",
+            "title": "Health Advice"
+          }
+        },
+        "type": "object",
+        "required": [
+          "aqi",
+          "category",
+          "dominant_pollutant",
+          "sub_indices",
+          "health_advice"
+        ],
+        "title": "AQIResponse"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "OutlierMethod": {
+        "type": "string",
+        "enum": [
+          "iqr",
+          "zscore"
+        ],
+        "title": "OutlierMethod"
+      },
+      "Pollutant": {
+        "type": "string",
+        "enum": [
+          "pm25",
+          "pm10",
+          "no2",
+          "so2",
+          "co",
+          "o3"
+        ],
+        "title": "Pollutant"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      }
+    }
+  },
+  "tags": [
+    {
+      "name": "General",
+      "description": "Welcome page and dataset information."
+    },
+    {
+      "name": "Analysis",
+      "description": "Descriptive statistics, trends and rankings."
+    },
+    {
+      "name": "Data Quality",
+      "description": "Custom actions: missing values and outliers."
+    },
+    {
+      "name": "AQI",
+      "description": "Custom action: Air Quality Index calculator."
+    }
+  ]
+}
