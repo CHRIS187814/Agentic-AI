@@ -130,12 +130,8 @@ python travel_planner_autogen.py
 ## Output Screenshots
 
 * **Test 1 & Test 2 Execution:**
-  ![Test 1 Output](screenshots/test1_output.png)
 * **Test 3 Budget Refinement Loop:**
-  ![Test 3 Refinement](screenshots/test3_refinement.png)
 * **Test 4 Early Termination & Test 5 Final Output:**
-  ![Test 4 and 5 Output](screenshots/test4_test5_output.png)
-
 ---
 
 ## Reflective Learning
