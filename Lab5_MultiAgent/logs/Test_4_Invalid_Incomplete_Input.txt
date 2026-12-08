@@ -1,0 +1,23 @@
+Test Scenario: Test_4_Invalid_Incomplete_Input
+Timestamp: 2026-12-08T07:26:45.296578
+User Prompt: Plan a trip for me.
+---------------------------------------------------------------------------
+
+[Message 1] --- user ---
+Plan a trip for me.
+
+
+[Message 2] --- Travel_Researcher ---
+INPUT_INCOMPLETE
+
+To plan your trip, I need a few more details:
+1. **Destination:** Where would you like to go?
+2. **Duration:** How many days will the trip be?
+3. **Budget:** What is your approximate budget (e.g., budget, mid-range, luxury)?
+
+*(Optional details to help me tailor it further: Who is traveling—solo, couple, family, friends? What are your main interests like food, history, adventure, or relaxation?)*
+
+
+---------------------------------------------------------------------------
+Stop Reason   : Text 'INPUT_INCOMPLETE' mentioned
+Total Messages: 2

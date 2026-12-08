@@ -1,0 +1,163 @@
+Test Scenario: Test_2_Complex_Multi_Agent
+Timestamp: 2026-12-08T07:25:52.994692
+User Prompt: Plan a 4-day family trip to Kerala (Kochi, Munnar, and Alleppey) for 4 people including two senior citizens who prefer minimal walking. Budget is INR 55,000. Vegetarian food only, include a houseboat experience.
+---------------------------------------------------------------------------
+
+[Message 1] --- user ---
+Plan a 4-day family trip to Kerala (Kochi, Munnar, and Alleppey) for 4 people including two senior citizens who prefer minimal walking. Budget is INR 55,000. Vegetarian food only, include a houseboat experience.
+
+
+[Message 2] --- Travel_Researcher ---
+### Trip Overview: 4-Day Kerala Family Trip
+* **Destination:** Kochi, Munnar, and Alleppey
+* **Duration:** 4 Days / 3 Nights
+* **Group:** 4 People (including 2 senior citizens with low mobility)
+* **Preferences:** Vegetarian food only, Houseboat experience, minimal walking.
+* **Total Budget:** INR 55,000
+
+---
+
+### 1. Neighborhood Stay Areas (Senior-Friendly)
+* **Kochi:** Fort Kochi or Ernakulam Central. *Recommendation:* Stay in Ernakulam/Marine Drive for modern, accessible hotels with elevators and closer proximity to AC transit.
+* **Munnar:** Pallivasal or Chithirapuram. *Recommendation:* Stay in a resort located away from steep uphill climbs, offering panoramic valley views without requiring walking.
+* **Alleppey:** Punnamada or Finishing Point Road. *Recommendation:* Board directly from the Nehru Trophy Finishing Point for smooth, step-free access to the houseboat.
+
+---
+
+### 2. Recommended Attractions (Low-Walking)
+* **Day 1 (Kochi):** 
+  * **Chinese Fishing Nets (Fort Kochi):** View from a comfortable auto-rickshaw or nearby seaside promenade (minimal walking).
+  * **Mattancherry Palace (Dutch Palace):** Ground floor exhibits are accessible; wheelchair available upon request.
+* **Day 2 (Munnar):** 
+  * **Tea Gardens & Photo Point:** Sightseeing via private cab with designated stops where you can step out directly onto flat viewing decks.
+  * **Eravikulam National Park (Alternative/Easier Option):** Skip the upper park trek and visit the **Tea Museum** in Munnar town instead—it has seating and a short, flat indoor tour.
+* **Day 3 & 4 (Alleppey):** 
+  * **Backwater Houseboat Cruise:** Zero walking required. Enjoy the scenery, village life, and sunsets directly from the shaded upper deck or air-conditioned lounge of a private 1-bedroom or 2-bedroom houseboat.
+
+---
+
+### 3. Local Transport Options
+* **Entire Trip:** Hire a dedicated AC Sedan (e.g., Dzire/Etios) for 4 days from Kochi to Munnar, then to Alleppey, and back to Kochi. This avoids changing trains/buses and ensures seniors are comfortable. 
+* *Estimated Cost:* ~INR 14,000 – 16,000 (inclusive of driver beta, toll, and parking).
+
+---
+
+### 4. Authentic Vegetarian Food Spots
+* **Kochi:** **Dhe Puttu** (offers traditional Kerala vegetarian puttu variations) or **Boutique Hotels in Ernakulam** for safe, hygienic South Indian thalis.
+* **Munnar:** **Saravana Bhavan** or **Rapsy Restaurant** (town center, known for veg Kerala parotta and veg curries).
+* **Alleppey:** **Thaff Restaurant** (offers good vegetarian local meals) or freshly prepared vegetarian sadya/meals cooked onboard your private houseboat by the resident chef.
+
+---
+
+### 5. Budget Breakdown & Feasibility Check
+* **Houseboat (1 Night with all meals - Veg):** INR 9,000 - 11,000
+* **Accommodation (Kochi & Munnar - 2 Nights with breakfast):** INR 6,000 - 8,000
+* **Private Cab (4 Days):** INR 15,000
+* **Food & Miscellaneous (Non-houseboat meals & entry fees):** INR 8,000
+* **Total Estimated Cost:** **INR 38,000 – 42,000**
+
+*Budget Status:* **APPROVED.** The estimated cost falls comfortably well within your INR 55,000 budget, leaving a safe buffer for comfort upgrades or emergencies.
+
+
+[Message 3] --- Budget_Planner ---
+As the Travel Budget Planner, I have reviewed the Travel_Researcher's proposal for the 4-day Kerala family trip for 4 people. Below is the itemized cost estimate based on their proposal, calculated using the higher end of their ranges to ensure a safe and realistic financial buffer.
+
+### Itemized Cost Estimate (in INR)
+
+1. **Accommodation (2 Nights - Kochi & Munnar, with breakfast):** INR 8,000
+2. **Food (Non-houseboat vegetarian meals & snacks for 4 people):** INR 6,000
+3. **Local Transport (Dedicated 4-day AC Sedan, inclusive of tolls/parking/driver beta):** INR 16,000
+4. **Entry Tickets & Sightseeing Permits (Tea Museum, Mattancherry Palace, etc.):** INR 2,000
+5. **Houseboat Experience (1 Night, Alleppey, inclusive of all vegetarian meals for 4):** INR 11,000
+6. **Contingency Buffer (10% for emergencies, medical needs for seniors, or tips):** INR 4,300
+
+* **Total Estimated Cost:** **INR 47,300**
+* **User's Budget:** **INR 55,000**
+
+---
+
+### Budget Comparison & Decision
+
+The total estimated cost of **INR 47,300** is well within the user's budget of **INR 55,000**, leaving a comfortable remaining balance of **INR 7,700** for any unexpected expenses or comfort upgrades. 
+
+**BUDGET_APPROVED**
+
+Passing the approved plan to the *Itinerary_Designer*.
+
+
+[Message 4] --- Itinerary_Designer ---
+# Consolidated 4-Day Kerala Family Trip Itinerary
+
+**Group Details:** 4 People (including 2 senior citizens with low-mobility needs)  
+**Preferences:** Minimal walking, 100% vegetarian food only, overnight houseboat experience  
+**Total Budget:** INR 55,000 (Approved at INR 47,300)  
+
+---
+
+## Day 1: Arrival in Kochi & Heritage Sightseeing
+* **Morning:** 
+  * Arrive in Kochi. Check into a senior-friendly hotel in Ernakulam/Marine Drive with elevator access. 
+  * Freshen up and enjoy a traditional South Indian vegetarian breakfast at the hotel or nearby.
+* **Afternoon:** 
+  * Board your dedicated AC Sedan and drive to Fort Kochi (approx. 45 mins). 
+  * View the iconic **Chinese Fishing Nets** comfortably from an auto-rickshaw or the flat seaside promenade (minimal walking). 
+  * Visit **Mattancherry Palace (Dutch Palace)**—explore the ground-floor historical exhibits (wheelchair accessible; seating available).
+* **Evening:** 
+  * Relish a traditional vegetarian dinner featuring local Kerala flavors at *Dhe Puttu* or a reputed restaurant in Ernakulam.
+* **Transit Tip:** Keep the AC sedan booked for the entire day so seniors do not have to walk between sights.
+
+---
+
+## Day 2: Scenic Drive to Munnar & Tea Country Views
+* **Morning:** 
+  * Enjoy breakfast at the hotel, check out, and embark on a scenic 4-hour drive to Munnar. 
+  * Stop briefly at low-walking scenic spots like the Cheeyappara Waterfalls view deck along the route.
+* **Afternoon:** 
+  * Check into your Munnar resort (located in Pallivasal/Chithirapuram away from steep slopes). 
+  * Enjoy a hot vegetarian lunch at a town-center spot like *Saravana Bhavan* or *Rapsy Restaurant*.
+* **Evening:** 
+  * Visit the **Munnar Tea Museum** instead of trekking the national park. It features a short, flat indoor tour, video presentations, and plenty of seating to learn about tea processing. 
+  * Relax at the resort and enjoy panoramic valley views from the balcony.
+
+---
+
+## Day 3: Munnar to Alleppey Houseboat Experience
+* **Morning:** 
+  * Have a leisurely breakfast at the Munnar resort, check out, and take a comfortable 4.5-hour drive down to Alleppey.
+* **Afternoon:** 
+  * Arrive at the Punnamada / Finishing Point Road in Alleppey for smooth, step-free boarding onto your private 1- or 2-bedroom AC houseboat. 
+  * Cruise begins! Relax on the shaded upper deck or air-conditioned lounge while watching rural backwater life glide by. 
+  * Enjoy a freshly prepared, authentic vegetarian lunch cooked on board by your private chef.
+* **Evening:** 
+  * Watch the sunset over the backwaters from the comfort of the houseboat deck. 
+  * Anchor by the lake for a peaceful, quiet night on the water. Savor a piping hot vegetarian dinner prepared onboard.
+
+---
+
+## Day 4: Disembarkation & Return to Kochi
+* **Morning:** 
+  * Wake up to serene backwater views and enjoy a hearty breakfast served on the houseboat.
+* **Afternoon:** 
+  * Disembark at Alleppey finishing point (step-free access) by 9:00 AM – 9:30 AM. 
+  * Board your AC sedan for the return drive to Kochi (approx. 1.5 to 2 hours) for your onward journey home, carrying wonderful memories of God's Own Country.
+
+---
+
+## Final Approved Budget Summary Table
+
+| Expense Category | Description | Cost (INR) |
+| :--- | :--- | :--- |
+| **Accommodation** | 2 Nights (Kochi & Munnar) with breakfast for 4 | ₹8,000 |
+| **Houseboat Experience** | 1 Night (Alleppey) with all-inclusive vegetarian meals for 4 | ₹11,000 |
+| **Local Transport** | Dedicated 4-day AC Sedan (tolls, parking, driver beta included) | ₹16,000 |
+| **Food & Refreshments** | Non-houseboat vegetarian lunches, dinners, and snacks | ₹6,000 |
+| **Sightseeing Permits** | Entry tickets (Tea Museum, Mattancherry Palace, etc.) | ₹2,000 |
+| **Contingency Buffer** | Emergency medical needs, tips, and minor incidentals | ₹4,300 |
+| **Total Estimated Cost** | **Fully within the 55,000 limit** | **₹47,300** |
+
+FINAL_ITINERARY_APPROVED
+
+
+---------------------------------------------------------------------------
+Stop Reason   : Text 'FINAL_ITINERARY_APPROVED' mentioned
+Total Messages: 4

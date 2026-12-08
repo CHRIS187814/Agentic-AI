@@ -1,0 +1,142 @@
+Test Scenario: Test_5_Termination_Verification
+Timestamp: 2026-12-08T07:27:01.260816
+User Prompt: Plan a 1-day heritage walk and cafe hopping itinerary in Pondicherry for 1 person with a budget of INR 3,000.
+---------------------------------------------------------------------------
+
+[Message 1] --- user ---
+Plan a 1-day heritage walk and cafe hopping itinerary in Pondicherry for 1 person with a budget of INR 3,000.
+
+
+[Message 2] --- Travel_Researcher ---
+**Itinerary: Pondicherry Heritage Walk & Cafe Hopping (1 Day)**
+
+* **Traveler:** Solo (1 person)
+* **Budget:** INR 3,000 (Estimated spend: ~INR 1,800–2,200, well within budget)
+
+### **1. Neighborhood Stay Area**
+* **White Town (French Quarter):** Best area to stay for heritage charm, walkable streets, and close proximity to cafes and the Promenade. 
+
+### **2. Local Transport Options**
+* **Rented Bicycle or Walking:** White Town and the Heritage Town are compact and best explored on foot or by renting a bicycle (approx. INR 150–200/day from local shops like *Green Bikes*).
+
+### **3. Heritage Attractions**
+* **Promenade Beach:** Start your morning with a peaceful walk along the rocky coastline. *(Free)*
+* **Aurobindo Ashram:** Visit the serene flower-decked samadhi of Sri Aurobindo and The Mother. *(Free)*
+* **French War Memorial & Goubert Avenue:** Historic landmarks reflecting the town's colonial past. *(Free)*
+* **Basilica of the Sacred Heart of Jesus:** A stunning example of Gothic architecture with beautiful stained-glass panels. *(Free)*
+
+### **4. Authentic Food & Cafe Spots**
+* **Breakfast – Café des Arts (French Quarter):** A charming, art-filled heritage French cafe. Try their croissants and café au lait. *(Approx. INR 400 - 500)*
+* **Lunch – Surguru (Sardar Vallabhbhai Patel Salai):** For an authentic, highly-rated South Indian thali or masala dosa. *(Approx. INR 250 - 350)*
+* **Mid-Afternoon Snack – Coromandel Cafe (ROMEO Lane area):** Step into a restored colonial bungalow for a refreshing iced tea or pastry. *(Approx. INR 400 - 500)*
+* **Dinner – Villa Shanti Restaurant (White Town):** Enjoy fusion local-French cuisine in a stunning courtyard setting. *(Approx. INR 600 - 800)*
+
+
+[Message 3] --- Budget_Planner ---
+# Travel Budget Evaluation Report
+
+**Traveler:** Solo (1 person)  
+**Destination:** Pondicherry (1-Day Heritage Walk & Cafe Hopping)  
+**User Budget:** INR 3,000  
+**Currency:** INR  
+
+---
+
+### **Itemized Cost Estimate**
+
+1. **Accommodation:** INR 0 *(Note: The itinerary proposes White Town for stay, but since this is a 1-day trip with no overnight stay mentioned, or assuming a day-trip structure based on the activities, lodging is set to INR 0. If an overnight stay is required, it would exceed the budget).*
+2. **Local Transport:** INR 200 *(Rented bicycle for the day)*
+3. **Food & Cafes:** 
+   * Breakfast (Café des Arts): INR 500
+   * Lunch (Surguru): INR 350
+   * Afternoon Snack (Coromandel Cafe): INR 500
+   * Dinner (Villa Shanti Restaurant): INR 800  
+   * *Food Subtotal:* INR 2,150
+4. **Entry Tickets:** INR 0 *(All proposed heritage attractions are free)*
+5. **Contingency Buffer (10%):** INR 235 *(Calculated on transport and food: INR 2,350 x 0.10)*
+
+---
+
+### **Budget Summary**
+
+* **Total Estimated Cost:** **INR 2,585**
+* **User Budget:** **INR 3,000**
+* **Variance:** +INR 415 (Under budget)
+
+---
+
+### **Status**
+
+**BUDGET_APPROVED**
+
+The total estimated cost of INR 2,585 is well within the user’s budget of INR 3,000, leaving a comfortable buffer for minor incidental expenses. 
+
+*Passing the approved plan to the Itinerary_Designer.*
+
+
+[Message 4] --- Itinerary_Designer ---
+With the budget officially approved by the Budget_Planner (Total Estimated Cost: INR 2,585 against a budget of INR 3,000), here is the final, consolidated day-by-day travel plan for your 1-day heritage walk and cafe hopping experience in Pondicherry.
+
+---
+
+# **Pondicherry Heritage Walk & Cafe Hopping: Final 1-Day Itinerary**
+
+* **Traveler:** Solo (1 person)
+* **Total Approved Budget:** INR 3,000
+
+---
+
+### **Day-by-Day Schedule**
+
+#### **Morning Block: Heritage & Coastal Breeze**
+* **07:00 AM – 08:30 AM | Promenade Beach & French War Memorial**
+  * *Activity:* Start your day early with a peaceful, vehicle-free walk along Goubert Avenue. Take in the sea breeze, view the French War Memorial, and watch the sunrise over the Bay of Bengal. *(Cost: Free)*
+* **08:30 AM – 09:30 AM | Breakfast at Café des Arts (White Town)**
+  * *Activity:* Settle into this vibrant, art-filled heritage French cafe. Enjoy a classic French breakfast of freshly baked croissants and a steaming *café au lait*. *(Cost: ~INR 500)*
+* **09:30 AM – 11:00 AM | Sri Aurobindo Ashram & Goubert Bazaar Walk**
+  * *Activity:* Visit the serene flower-decked *samadhi* of Sri Aurobindo and The Mother. Afterward, take a leisurely stroll through the mustard-yellow colonial streets of White Town. *(Cost: Free)*
+
+#### **Afternoon Block: Architecture & South Indian Flavors**
+* **11:00 AM – 12:30 PM | Basilica of the Sacred Heart of Jesus**
+  * *Activity:* Cycle over to the South Boulevard to admire this magnificent 20th-century Gothic church, renowned for its stunning stained-glass panels depicting the life of Christ. *(Cost: Free)*
+* **12:30 PM – 02:00 PM | Lunch at Surguru (Sardar Vallabhbhai Patel Salai)**
+  * *Activity:* Switch from French colonial vibes to authentic local cuisine. Relish a traditional South Indian thali or a crispy masala dosa. *(Cost: ~INR 350)*
+* **02:00 PM – 04:00 PM | Heritage Exploring & Rest**
+  * *Activity:* Cycle down to the French Quarter, capture photographs of vibrant bougainvillea-draped colonial villas, and browse local boutiques.
+* **04:00 PM – 05:30 PM | Mid-Afternoon Snack at Coromandel Cafe**
+  * *Activity:* Step into a beautifully restored colonial bungalow for a refreshing iced tea, artisanal pastry, or coffee in their charming courtyard. *(Cost: ~INR 500)*
+
+#### **Evening Block: Sunset & Fine Dining**
+* **05:30 PM – 07:00 PM | Goubert Avenue Sunset & Seaside Stroll**
+  * *Activity:* Return to the Promenade as traffic closes for the evening. Enjoy the lively yet relaxed atmosphere as locals and travelers gather by the sea. *(Cost: Free)*
+* **07:00 PM – 09:00 PM | Dinner at Villa Shanti Restaurant (White Town)**
+  * *Activity:* Conclude your day with a memorable dinner combining local and French fusion cuisine in a gorgeous, modern-meets-heritage courtyard setting. *(Cost: ~INR 800)*
+
+---
+
+### **Transit Tips**
+* **Getting Around:** Rent a bicycle for the day from a local shop like *Green Bikes* (approx. INR 150–200/day). White Town and the Heritage Town are compact, flat, and entirely pedestrian- and cyclist-friendly, making bicycles the best way to soak in the French architecture at your own pace.
+
+---
+
+### **Final Approved Budget Summary Table**
+
+| Expense Category | Description | Cost (INR) |
+| :--- | :--- | :--- |
+| **Local Transport** | Rented bicycle for the day | 200 |
+| **Food & Cafes** | Breakfast (Café des Arts) | 500 |
+| **Food & Cafes** | Lunch (Surguru) | 350 |
+| **Food & Cafes** | Afternoon Snack (Coromandel Cafe) | 500 |
+| **Food & Cafes** | Dinner (Villa Shanti Restaurant) | 800 |
+| **Entry Tickets** | All heritage sites & attractions | 0 |
+| **Contingency Buffer** | ~10% buffer for miscellaneous expenses | 235 |
+| **TOTAL ESTIMATED COST** | | **2,585** |
+| **User Budget** | | **3,000** |
+| **Variance** | *(Under Budget)* | **+415** |
+
+FINAL_ITINERARY_APPROVED
+
+
+---------------------------------------------------------------------------
+Stop Reason   : Text 'FINAL_ITINERARY_APPROVED' mentioned
+Total Messages: 4
