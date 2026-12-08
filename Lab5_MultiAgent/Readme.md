@@ -27,7 +27,7 @@ Lab5_MultiAgent/
 
 ## Multi-Agent Architecture
 
-![Multi-Agent Architecture Diagram](architecture_diagram.png)
+![Multi-Agent Architecture Diagram](Lab5_MultiAgent/MAS Archtechture.png)
 
 ```mermaid
 flowchart TD
