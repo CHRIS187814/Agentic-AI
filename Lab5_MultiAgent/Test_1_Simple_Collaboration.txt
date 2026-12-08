@@ -1,0 +1,144 @@
+Test Scenario: Test_1_Simple_Collaboration
+Timestamp: 2026-12-08T07:25:16.327380
+User Prompt: Plan a 2-day weekend trip to Jaipur for a solo traveler with a budget of INR 8,000. Interested in heritage forts and local street food.
+---------------------------------------------------------------------------
+
+[Message 1] --- user ---
+Plan a 2-day weekend trip to Jaipur for a solo traveler with a budget of INR 8,000. Interested in heritage forts and local street food.
+
+
+[Message 2] --- Travel_Researcher ---
+### **Trip Overview: Jaipur Weekend Getaway**
+* **Destination:** Jaipur, Rajasthan
+* **Duration:** 2 Days / 1 Night
+* **Traveler Type:** Solo Traveler
+* **Interests:** Heritage Forts & Local Street Food
+* **Total Budget:** INR 8,000 (Estimated spend: ~INR 5,500 – Well within budget)
+
+---
+
+### **1. Neighborhood Stay Area**
+* **Recommendation:** **Bani Park or near the Railway Station**
+* **Why:** It’s centrally located, quiet, safe for solo travelers, and packed with excellent budget hostels and guesthouses.
+* **Top Pick:** *Zostel Jaipur* (Bani Park) or *Pearl Palace Heritage*. A dorm bed or a budget private room will cost around INR 800–INR 1,500/night.
+
+---
+
+### **2. Top Attractions**
+* **Day 1: Majestic Forts & Palaces**
+  * **Amber Fort:** The crown jewel of Jaipur. Go early to beat the crowd. *(Entry: ~INR 100 for Indians / INR 550 for foreigners)*.
+  * **Jaigarh Fort:** Walk up from Amber Fort for massive cannons and panoramic views. *(Entry: ~INR 85)*.
+  * **Hawa Mahal:** Iconic facade for photos during the late afternoon golden hour. *(Entry: ~INR 50)*.
+* **Day 2: City Heritage & Culture**
+  * **City Palace & Jantar Mantar:** Royal residence and astronomical observatory right in the old city. *(Combined/Individual entry: ~INR 200–700)*.
+  * **Pattika/Tripolia Bazaar:** Walk through the bustling old markets for traditional crafts and people-watching.
+
+---
+
+### **3. Local Transport Options**
+* **Primary Mode:** **Auto-rickshaws and E-rickshaws** for short hops within the old city. Use Ola/Uber Auto to avoid haggling.
+* **Inter-fort Travel:** Shared autos or an app-based cab to Amber Fort (approx. INR 250–300 one way from the center).
+* **Budget Allocation:** ~INR 800 for the entire weekend.
+
+---
+
+### **4. Authentic Food Spots (Street Food & Local Eats)**
+* **Rawat Mishtan Bhandar (Sindhi Camp):** Famous for authentic, flaky *Pazya Kachori* and *Mawa Kachori*. (Cost: ~INR 100)
+* **Pandit Ji Ka Paratha (Tripolia Bazar):** Legendary street-side parathas loaded with butter. (Cost: ~INR 100–150)
+* **Lassiwala (MI Road):** The iconic kulhad lassi. Go before afternoon as they sell out fast. (Cost: ~INR 50)
+* **rakash Bhojanalaya (Station Road):** Authentic, homely Rajasthani Thali for dinner. (Cost: ~INR 250–350)
+* **Street Chaat at Masala Chowk:** A clean, open-air food court near Albert Hall featuring local street delicacies like *Mirchi Bada* and *Pyaaz Kachori*. (Cost: ~INR 200)
+
+---
+
+### **Budget Breakdown (Estimated)**
+* **Accommodation (1 Night Hostel):** INR 1,000
+* **Food & Street Eats:** INR 1,200
+* **Sightseeing & Monument Entries:** INR 1,500
+* **Local Transport (Autos/Cabs):** INR 900
+* **Buffer / Souvenirs:** INR 400
+* **Total Estimated Cost:** **INR 5,000** (Leaves you a comfortable safety margin within your INR 8,000 budget).
+
+
+[Message 3] --- Budget_Planner ---
+### **Financial Review & Cost Estimate**
+
+**Currency:** INR  
+**User Budget:** INR 8,000  
+
+#### **Itemized Cost Estimate:**
+* **Accommodation (1 Night in a Hostel Dorm):** INR 1,000
+* **Food & Local Street Eats:** INR 1,200
+* **Local Transport (Autos/Cabs):** INR 900
+* **Entry Tickets (Amber, Jaigarh, Hawa Mahal, City Palace, Jantar Mantar):** INR 1,500
+* **Contingency Buffer (Miscellaneous/Souvenirs):** INR 400
+
+#### **Total Estimated Cost:** **INR 5,000**
+
+---
+
+### **Budget Status:**
+**BUDGET_APPROVED**
+
+The total estimated cost of INR 5,000 is well within the user's maximum budget of INR 8,000, leaving a healthy buffer of INR 3,000 for unexpected expenses or upgraded dining/shopping. 
+
+Passing the approved plan to the **Itinerary_Designer**.
+
+
+[Message 4] --- Itinerary_Designer ---
+# Consolidated Final Itinerary: Jaipur Weekend Getaway (Solo Explorer)
+
+With the budget officially approved at **INR 5,000** (well under your INR 8,000 maximum limit), here is your complete, day-by-day travel plan designed for a solo traveler focused on heritage forts and iconic street food.
+
+---
+
+### **Trip Summary**
+* **Destination:** Jaipur, Rajasthan
+* **Duration:** 2 Days / 1 Night
+* **Traveler Type:** Solo Traveler
+* **Stay Area:** Bani Park / Railway Station Area (Zostel Jaipur or Pearl Palace Heritage)
+
+---
+
+### **Day 1: Majestic Forts, Palaces & Old City Flavors**
+
+* **Morning (08:30 AM – 12:30 PM): Amber Fort & Jaigarh Fort**
+  * *Activity:* Head out early via an Ola/Uber Auto to Amber Fort to beat the morning tourist rush. Explore the stunning courtyards, mirror palace (Sheesh Mahal), and ramparts. Afterwards, take the scenic walking trail up to Jaigarh Fort to view the massive Jaivana cannon and enjoy panoramic views of Maota Lake.
+  * *Transit Tip:* Book an app-based auto or cab from your hostel to avoid aggressive street haggling (approx. INR 250–300).
+* **Afternoon (01:00 PM – 03:30 PM): Lunch & Hawa Mahal**
+  * *Activity:* Grab a legendary *Pyaaz Kachori* at **Rawat Mishtan Bhandar** (Sindhi Camp) or head straight toward the old city for lunch. Afterward, make your way to **Hawa Mahal** for late-afternoon golden-hour photos of its iconic honeycomb facade.
+* **Evening (04:00 PM – 08:00 PM): Old Bazaar Stroll & Traditional Dinner**
+  * *Activity:* Wander through Tripolia and Johari Bazaars for vibrant people-watching and local crafts. Stop for a refreshing, creamy *Kulhad Lassi* at **Lassiwala** on MI Road. Conclude your evening with an authentic Rajasthani Thali at **Prakash Bhojanalaya** near Station Road.
+  * *Transit Tip:* Use local e-rickshaws for short hops around the walled city (usually INR 20–50 per shared ride).
+
+---
+
+### **Day 2: Royal Heritage & Street Food Finale**
+
+* **Morning (09:00 AM – 01:00 PM): City Palace & Jantar Mantar**
+  * *Activity:* Start your day at the heart of the old city exploring the **City Palace** museums and the UNESCO-listed astronomical instruments at **Jantar Mantar**. 
+* **Afternoon (01:30 PM – 03:30 PM): Street Food Feast at Masala Chowk**
+  * *Activity:* Head over to **Masala Chowk** (near Albert Hall Museum)—a clean, open-air food court that brings together Jaipur's finest street food vendors under one roof. Sample local favorites like *Mirchi Bada*, golgappe, and kachoris.
+* **Evening (04:00 PM onwards): Souvenir Shopping & Departure**
+  * *Activity:* Spend your final hour picking up small souvenirs or spices in the local markets before heading back to your hostel to collect your bags, then proceeding to the railway station or bus stand for your departure.
+
+---
+
+### **Final Approved Budget Summary**
+
+| Expense Category | Estimated Cost (INR) |
+| :--- | :--- |
+| **Accommodation** (1 Night Hostel Dorm) | INR 1,000 |
+| **Food & Local Street Eats** | INR 1,200 |
+| **Local Transport** (Autos/Cabs/E-rickshaws) | INR 900 |
+| **Sightseeing & Monument Entries** | INR 1,500 |
+| **Contingency Buffer / Souvenirs** | INR 400 |
+| **Total Estimated Cost** | **INR 5,000** |
+| *Remaining Safety Margin from INR 8,000 Limit* | *INR 3,000* |
+
+FINAL_ITINERARY_APPROVED
+
+
+---------------------------------------------------------------------------
+Stop Reason   : Text 'FINAL_ITINERARY_APPROVED' mentioned
+Total Messages: 4
