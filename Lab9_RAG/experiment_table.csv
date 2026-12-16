@@ -1,0 +1,7 @@
+Setting,chunk_size,k,search_type,chunks,correct /10,accuracy
+Baseline,800,4,similarity,8,10,100%
+Small chunks,400,4,similarity,16,9,90%
+Large chunks,1500,4,similarity,4,10,100%
+k = 2,800,2,similarity,8,9,90%
+k = 8,800,8,similarity,8,10,100%
+MMR,800,4,mmr,8,10,100%

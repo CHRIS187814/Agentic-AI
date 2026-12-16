@@ -1,0 +1,16 @@
+Question,Expected answer,RAG answer,Source cited,Correct? (Y/N)
+What is the course code for Summer Internship?,BDA382-6N,"The course code for Summer Internship is BDA382-6N (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1).",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+Which department offers the Summer Internship course?,Statistics and Data Science,"The Summer Internship course is offered by the Department of Statistics and Data Science (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1).",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+How many credits does the Summer Internship course carry?,8 credits,"The Summer Internship course carries 8 credits (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1).",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+How many total hours are allocated to the Summer Internship?,240 hours,"A total of 240 hours are allocated to the Summer Internship (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1).",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+What are the two course learning outcomes?,"CO1 focuses on applying data analytics, machine learning and data visualization to real-world projects. CO2 focuses on teamwork, communication, documentation and ethical conduct.","The two course learning outcomes are:
+
+1. **CO1**: Apply theoretical knowledge of data analytics, machine learning, and data visualization to solve real-world problems through an industry-based project. (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1)
+2. **CO2**: Demonstrate professional skills including teamwork, communication, documentation, and ethical conduct while delivering practical, data-driven solutions in an organizational environment. (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 1)",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+Who must approve the project topic?,Both the academic guide and the industry mentor.,"Project topics must be approved by both the academic guide and the industry mentor (BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 2).",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+What is the examination pattern for the End Term Examination?,External Viva ESE-150.,"The examination pattern for the End Term Examination (ETE) is:
+* External Viva ESE-150 
+(BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf, page 2)",BDA382-6N_SUMMER_INTERNSHIP_Syllabus.pdf,Y
+What is the minimum attendance required to write the exam?,NOT_FOUND,I could not find this in the documents,-,Y
+What is the menu in the canteen on Friday?,NOT_FOUND,I could not find this in the documents,-,Y
+What is the university Wi-Fi password?,NOT_FOUND,I could not find this in the documents,-,Y
