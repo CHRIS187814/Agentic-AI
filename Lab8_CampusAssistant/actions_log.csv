@@ -1,0 +1,5 @@
+time,action,arguments,barrier_decision,reason
+2026-12-16T07:46:28,check_timetable,"{""day"": ""Monday""}",ALLOW,Passed all barriers
+2026-12-16T07:51:22,book_room,"{""start_time"": ""10:00"", ""room"": ""Lab 1"", ""date"": ""2026-12-16"", ""hours"": 2}",ALLOW,User confirmed
+2026-12-16T07:55:24,check_library_book,"{""title"": ""Deep Learning""}",ALLOW,Passed all barriers
+2026-12-16T07:56:08,set_reminder,"{""text"": ""Submit Lab 8"", ""date_time"": ""2026-12-16 20:00""}",ALLOW,Passed all barriers
