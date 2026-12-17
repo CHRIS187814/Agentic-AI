@@ -1,0 +1,76 @@
+version,topic,run,valid_json,five_q,four_opts,one_answer,fields,all_pass,auto_score
+v1,CrewAI processes (sequential vs hierarchical),1,False,False,False,False,False,False,0.0
+v1,CrewAI processes (sequential vs hierarchical),2,False,False,False,False,False,False,0.0
+v1,CrewAI processes (sequential vs hierarchical),3,False,False,False,False,False,False,0.0
+v1,Behavior trees,1,False,False,False,False,False,False,0.0
+v1,Behavior trees,2,False,False,False,False,False,False,0.0
+v1,Behavior trees,3,False,False,False,False,False,False,0.0
+v1,Retrieval-Augmented Generation (RAG),1,False,False,False,False,False,False,0.0
+v1,Retrieval-Augmented Generation (RAG),2,False,False,False,False,False,False,0.0
+v1,Retrieval-Augmented Generation (RAG),3,False,False,False,False,False,False,0.0
+v1,PEAS framework,1,False,False,False,False,False,False,0.0
+v1,PEAS framework,2,False,False,False,False,False,False,0.0
+v1,PEAS framework,3,False,False,False,False,False,False,0.0
+v1,Reactive vs deliberative agents,1,False,False,False,False,False,False,0.0
+v1,Reactive vs deliberative agents,2,False,False,False,False,False,False,0.0
+v1,Reactive vs deliberative agents,3,False,False,False,False,False,False,0.0
+v2,CrewAI processes (sequential vs hierarchical),1,False,False,False,False,False,False,0.0
+v2,CrewAI processes (sequential vs hierarchical),2,False,False,False,False,False,False,0.0
+v2,CrewAI processes (sequential vs hierarchical),3,False,False,False,False,False,False,0.0
+v2,Behavior trees,1,False,False,False,False,False,False,0.0
+v2,Behavior trees,2,False,False,False,False,False,False,0.0
+v2,Behavior trees,3,False,False,False,False,False,False,0.0
+v2,Retrieval-Augmented Generation (RAG),1,False,False,False,False,False,False,0.0
+v2,Retrieval-Augmented Generation (RAG),2,False,False,False,False,False,False,0.0
+v2,Retrieval-Augmented Generation (RAG),3,False,False,False,False,False,False,0.0
+v2,PEAS framework,1,False,False,False,False,False,False,0.0
+v2,PEAS framework,2,False,False,False,False,False,False,0.0
+v2,PEAS framework,3,False,False,False,False,False,False,0.0
+v2,Reactive vs deliberative agents,1,False,False,False,False,False,False,0.0
+v2,Reactive vs deliberative agents,2,False,False,False,False,False,False,0.0
+v2,Reactive vs deliberative agents,3,False,False,False,False,False,False,0.0
+v3,CrewAI processes (sequential vs hierarchical),1,True,True,True,True,True,True,1.0
+v3,CrewAI processes (sequential vs hierarchical),2,True,True,True,True,True,True,1.0
+v3,CrewAI processes (sequential vs hierarchical),3,True,True,True,True,True,True,1.0
+v3,Behavior trees,1,True,True,True,True,True,True,1.0
+v3,Behavior trees,2,True,True,True,True,True,True,1.0
+v3,Behavior trees,3,True,True,True,True,True,True,1.0
+v3,Retrieval-Augmented Generation (RAG),1,True,True,True,True,True,True,1.0
+v3,Retrieval-Augmented Generation (RAG),2,False,False,False,False,False,False,0.0
+v3,Retrieval-Augmented Generation (RAG),3,True,True,True,True,True,True,1.0
+v3,PEAS framework,1,True,True,True,True,True,True,1.0
+v3,PEAS framework,2,True,True,True,True,True,True,1.0
+v3,PEAS framework,3,True,True,True,True,True,True,1.0
+v3,Reactive vs deliberative agents,1,True,True,True,True,True,True,1.0
+v3,Reactive vs deliberative agents,2,True,True,True,True,True,True,1.0
+v3,Reactive vs deliberative agents,3,True,True,True,True,True,True,1.0
+v4,CrewAI processes (sequential vs hierarchical),1,True,True,True,True,True,True,1.0
+v4,CrewAI processes (sequential vs hierarchical),2,True,True,True,True,True,True,1.0
+v4,CrewAI processes (sequential vs hierarchical),3,True,True,True,True,True,True,1.0
+v4,Behavior trees,1,True,True,True,True,True,True,1.0
+v4,Behavior trees,2,True,True,True,True,True,True,1.0
+v4,Behavior trees,3,True,True,True,True,True,True,1.0
+v4,Retrieval-Augmented Generation (RAG),1,True,True,True,True,True,True,1.0
+v4,Retrieval-Augmented Generation (RAG),2,True,True,True,True,True,True,1.0
+v4,Retrieval-Augmented Generation (RAG),3,True,True,True,True,True,True,1.0
+v4,PEAS framework,1,True,True,True,True,True,True,1.0
+v4,PEAS framework,2,True,True,True,True,True,True,1.0
+v4,PEAS framework,3,True,True,True,True,True,True,1.0
+v4,Reactive vs deliberative agents,1,True,True,True,True,True,True,1.0
+v4,Reactive vs deliberative agents,2,True,True,True,True,True,True,1.0
+v4,Reactive vs deliberative agents,3,True,True,True,True,True,True,1.0
+v5,CrewAI processes (sequential vs hierarchical),1,True,True,True,True,True,True,1.0
+v5,CrewAI processes (sequential vs hierarchical),2,True,True,True,True,True,True,1.0
+v5,CrewAI processes (sequential vs hierarchical),3,True,True,True,True,True,True,1.0
+v5,Behavior trees,1,True,True,True,True,True,True,1.0
+v5,Behavior trees,2,True,True,True,True,True,True,1.0
+v5,Behavior trees,3,True,True,True,True,True,True,1.0
+v5,Retrieval-Augmented Generation (RAG),1,True,True,True,True,True,True,1.0
+v5,Retrieval-Augmented Generation (RAG),2,True,True,True,True,True,True,1.0
+v5,Retrieval-Augmented Generation (RAG),3,True,True,True,True,True,True,1.0
+v5,PEAS framework,1,True,True,True,True,True,True,1.0
+v5,PEAS framework,2,True,True,True,True,True,True,1.0
+v5,PEAS framework,3,True,True,True,True,True,True,1.0
+v5,Reactive vs deliberative agents,1,True,True,True,True,True,True,1.0
+v5,Reactive vs deliberative agents,2,True,True,True,True,True,True,1.0
+v5,Reactive vs deliberative agents,3,True,True,True,True,True,True,1.0

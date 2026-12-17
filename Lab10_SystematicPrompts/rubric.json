@@ -1,0 +1,36 @@
+{
+  "topics": [
+    "CrewAI processes (sequential vs hierarchical)",
+    "Behavior trees",
+    "Retrieval-Augmented Generation (RAG)",
+    "PEAS framework",
+    "Reactive vs deliberative agents"
+  ],
+  "rubric": {
+    "correctness": {
+      "1": "Marked answer is wrong or more than one option is correct.",
+      "3": "Answer is correct but the question is slightly ambiguous or has a minor factual slip.",
+      "5": "Exactly one option is correct and the key is factually right for every question."
+    },
+    "distractors": {
+      "1": "Wrong options are absurd, obviously false or duplicates.",
+      "3": "Some distractors are plausible, others are weak or easy to eliminate.",
+      "5": "All three wrong options are plausible misconceptions and clearly wrong."
+    },
+    "clarity": {
+      "1": "Questions or explanations are confusing, vague or badly worded.",
+      "3": "Mostly understandable but some wording is awkward or explanations are generic.",
+      "5": "Every question is precise, self-contained, and the one-line explanation is useful."
+    },
+    "difficulty": {
+      "1": "Difficulty labels do not match the questions at all.",
+      "3": "About half the labels match; the quiz is not well graded for 6th-semester level.",
+      "5": "Labels match actual difficulty and the quiz fits 6th-semester level."
+    },
+    "format": {
+      "1": "Not valid JSON or many fields missing.",
+      "3": "Valid JSON but extra text/fences, wrong question count or a field missing.",
+      "5": "Pure valid JSON, 5 questions, 4 options each, all fields present."
+    }
+  }
+}

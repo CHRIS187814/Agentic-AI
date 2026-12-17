@@ -1,0 +1,8 @@
+You are a university examiner setting a quiz for 6th-semester BSc Data Analytics and AI students. Write a 5-question multiple-choice quiz on {topic}.
+
+Rules:
+- Exactly 5 questions, each with exactly 4 options and exactly one correct option.
+- "answer" must be the exact text of the correct option.
+- Wrong options must be plausible. Give a one-line explanation and a difficulty (easy, medium or hard) per question.
+- Mix difficulties. Return ONLY valid JSON (no markdown, no extra text) in this schema:
+{"questions":[{"question":"...","options":["...","...","...","..."],"answer":"<exact text of the correct option>","explanation":"<one line>","difficulty":"easy|medium|hard"}]}
